@@ -5,7 +5,7 @@ PHP-приложение со списком заметок. Данные хра
 
 ## Запуск
 1. Запустите Apache в XAMPP.
-2. Откройте: http://localhost/trpo-pr06-student/public/index.php
+2. Откройте: http://localhost:5500/index.php
 
 ## Файловое хранилище
 Данные читаются и сохраняются в `dataset/notes.json` через класс `Storage`. Он использует `file_get_contents` и `json_decode` с флагом `JSON_THROW_ON_ERROR`, а также `json_encode` при записи. Ограничения подхода: файл не защищён от одновременной записи, плохо масштабируется при большом объёме данных.
